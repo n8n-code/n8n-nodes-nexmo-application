@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class NexmoApplication implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'nexmo-application',
+		displayName: 'Nexmo Application',
 		name: 'N8nDevNexmoApplication',
 		icon: { light: 'file:./nexmo-application.svg', dark: 'file:./nexmo-application.dark.svg' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'n8n community node for nexmo-application API',
-		defaults: { name: 'nexmo-application' },
+		description: 'n8n community node for Nexmo Application API',
+		defaults: { name: 'Nexmo Application' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

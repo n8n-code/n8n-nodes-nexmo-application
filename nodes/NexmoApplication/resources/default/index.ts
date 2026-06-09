@@ -97,7 +97,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "api_key",
 			"required": true,
 			"description": "You can find your API key in your [account overview](https://dashboard.nexmo.com/account-overview)",
@@ -123,7 +123,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Secret",
+			"displayName": "API Secret",
 			"name": "api_secret",
 			"required": true,
 			"description": "You can find your API secret in your [account overview](https://dashboard.nexmo.com/account-overview)",
@@ -243,7 +243,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Answer Url",
+			"displayName": "Answer URL",
 			"name": "answer_url",
 			"type": "string",
 			"default": "https://example.com/webhooks/answer",
@@ -269,7 +269,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "api_key",
 			"type": "string",
 			"default": "ap1k3y",
@@ -295,7 +295,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Api Secret",
+			"displayName": "API Secret",
 			"name": "api_secret",
 			"type": "string",
 			"default": "230e6cf0709417176df1b4fc1e083adc",
@@ -345,7 +345,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Event Url",
+			"displayName": "Event URL",
 			"name": "event_url",
 			"type": "string",
 			"default": "https://example.com/webhooks/event",
@@ -395,7 +395,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Inbound Url",
+			"displayName": "Inbound URL",
 			"name": "inbound_url",
 			"type": "string",
 			"default": "https://example.com/webhooks/inbound",
@@ -471,7 +471,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Status Url",
+			"displayName": "Status URL",
 			"name": "status_url",
 			"type": "string",
 			"default": "https://example.com/webhooks/status",
@@ -551,7 +551,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "app_id",
 			"required": true,
 			"description": "The ID allocated to your application by Nexmo.",
@@ -588,7 +588,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "api_key",
 			"required": true,
 			"description": "You can find your API key in your [account overview](https://dashboard.nexmo.com/account-overview)",
@@ -614,7 +614,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Secret",
+			"displayName": "API Secret",
 			"name": "api_secret",
 			"required": true,
 			"description": "You can find your API secret in your [account overview](https://dashboard.nexmo.com/account-overview)",
@@ -640,7 +640,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "app_id",
 			"required": true,
 			"description": "The ID allocated to your application by Nexmo.",
@@ -677,7 +677,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "app_id",
 			"required": true,
 			"description": "The ID allocated to your application by Nexmo.",
@@ -720,7 +720,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Answer Url",
+			"displayName": "Answer URL",
 			"name": "answer_url",
 			"type": "string",
 			"default": "https://example.com/webhooks/answer",
@@ -746,7 +746,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "api_key",
 			"type": "string",
 			"default": "ap1k3y",
@@ -772,7 +772,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Api Secret",
+			"displayName": "API Secret",
 			"name": "api_secret",
 			"type": "string",
 			"default": "230e6cf0709417176df1b4fc1e083adc",
@@ -822,7 +822,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Event Url",
+			"displayName": "Event URL",
 			"name": "event_url",
 			"type": "string",
 			"default": "https://example.com/webhooks/event",

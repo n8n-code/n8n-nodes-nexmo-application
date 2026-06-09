@@ -53,9 +53,16 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Get retrieve all applications, Post create application, Delete destroy application, Get retrieve application, Put update application |
+<details>
+<summary><b>Default</b> (5 operations)</summary>
+
+- Get Retrieve all Applications
+- Post Create Application
+- Delete Destroy Application
+- Get Retrieve Application
+- Put Update Application
+
+</details>
 
 ---
 

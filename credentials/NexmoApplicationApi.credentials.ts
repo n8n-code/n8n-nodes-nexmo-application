@@ -8,7 +8,7 @@ import type {
 export class NexmoApplicationApi implements ICredentialType {
 	name = 'N8nDevNexmoApplicationApi';
 
-	displayName = 'nexmo-application API';
+	displayName = 'Nexmo Application API';
 
 	icon: Icon = { light: 'file:../nodes/NexmoApplication/nexmo-application.svg', dark: 'file:../nodes/NexmoApplication/nexmo-application.dark.svg' };
 
@@ -22,7 +22,7 @@ export class NexmoApplicationApi implements ICredentialType {
 			default: 'https://api.nexmo.com/v1/applications',
 			required: true,
 			placeholder: 'https://api.nexmo.com/v1/applications',
-			description: 'The base URL of your nexmo-application API server',
+			description: 'The base URL of your Nexmo Application API server',
 		},
 		{
 			displayName: 'API Key',
